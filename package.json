@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "name": "oildash",
+  "version": "1.0.0",
+  "description": "OILDash - Industrial monitoring system",
+  "scripts": {
+    "dev:backend": "pnpm --filter backend dev",
+    "dev:frontend": "pnpm --filter frontend dev",
+    "dev": "pnpm -r dev"
+  },
+  "devDependencies": {},
+  "pnpm": {
+    "overrides": {}
+  }
+}
